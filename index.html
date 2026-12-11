@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>BLDEACET AI College FAQ Chatbot</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- TOP HEADER: COLLEGE LOGO + NAME -->
+    <header class="site-header">
+
+        <div class="brand">
+
+            <div class="logo-wrap">
+
+                <img
+                    src="/static/images/logo.png"
+                    alt="BLDEACET College Logo"
+                    class="logo"
+                    onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';"
+                >
+
+                <span class="logo-fallback" id="logo-fallback">
+                    B
+                </span>
+
+            </div>
+
+            <div class="brand-text">
+
+                <h1>BLDEACET</h1>
+
+                <p>
+                    BLDE Association of Engineering and Technology
+                    &middot; Vijayapura, Karnataka
+                </p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CHAT SECTION -->
+    <main>
+
+        <div class="chat-layout">
+
+            <!-- CHATBOT AVATAR ON LEFT -->
+            <div class="chatbot-avatar">
+
+                <div class="avatar-circle">
+                    🤖
+                </div>
+
+                <h3>AI Assistant</h3>
+
+                <p>Here to help you!</p>
+
+                <span class="online-status">
+                    ● Online
+                </span>
+
+            </div>
+
+
+            <!-- COMPLETE CHATBOT BOX -->
+            <section class="chat-card">
+
+    <!-- INTRODUCTION -->
+    <div class="intro">
+
+        <div class="intro-top">
+
+            <h2>BLDEACET AI College FAQ Chatbot</h2>
+
+            <button type="button" id="clear-chat" class="clear-btn">
+                Clear Chat
+            </button>
+
+        </div>
+
+        <p>
+            Hi! I answer student questions using the college's
+            official FAQ list. If I don't know something,
+            I'll tell you to contact the college office.
+        </p>
+
+    </div>
+
+
+    <!-- CHAT CONVERSATION AREA -->
+    <div id="chat-box">
+
+        <!-- AI WELCOME MESSAGE -->
+        <div class="bot-message">
+
+            <div class="bot-avatar">🤖</div>
+
+            <div class="bot-text">
+                Hello! Welcome to BLDEACET.
+                How can I help you today?
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- QUICK QUESTIONS ABOVE INPUT -->
+    <div class="quick-questions">
+
+        <span>Frequently Asked Questions:</span>
+
+        <button type="button" class="suggestion">
+            Courses offered
+        </button>
+
+        <button type="button" class="suggestion">
+            Admission
+        </button>
+
+        <button type="button" class="suggestion">
+            College timings
+        </button>
+
+        <button type="button" class="suggestion">
+            Fee structure
+        </button>
+
+    </div>
+
+
+    <!-- USER INPUT -->
+    <form id="chat-form">
+
+        <input
+            id="user-input"
+            type="text"
+            placeholder="Type your question..."
+            autocomplete="off"
+            required
+        >
+
+        <button type="submit">
+            Send
+        </button>
+
+    </form>
+
+
+    <!-- DISCLAIMER -->
+    <p class="disclaimer">
+        AI answers may be incomplete. Please confirm
+        important details with the college office.
+    </p>
+
+</section>
+<script src="/static/chat.js"></script>
